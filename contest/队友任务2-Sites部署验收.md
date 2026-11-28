@@ -1,5 +1,12 @@
 # 队友任务 2：Qoder Sites 部署与公网验收（约 30–60 分钟）
 
+## 当前状态（2026-11-29）
+
+- 演示 Supabase 库已完成并核验：`https://ulatrjbtjszeptztvriz.supabase.co`，公开 key 已配置到本地参赛构建。
+- Qoder Sites 草稿已创建，已分配地址 `https://chu-song-request-wsm99b4nqtc.qoder.zone`，当前尚未发布，公网暂不可访问。
+- 唯一阻塞：需要在 Qoder Sites → Settings → Secrets 中填写 `CHU_DB_URL` 和 `CHU_DB_SECRET`。`CHU_DB_URL` 填上面的 Project URL；`CHU_DB_SECRET` 由 longanuo 私下交接，禁止贴回聊天、仓库或截图。
+- 填写完成后回到 Qoder 对话发送“Secrets 已填，继续发布”，再完成桌面/手机验收。
+
 ## 背景
 
 把「长大小麦君点歌台」参赛演示版部署到 **Qoder Sites**，拿到一个公网可访问的网址（比赛硬性要求）。
